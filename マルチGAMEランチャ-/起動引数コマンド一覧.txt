@@ -1,0 +1,46 @@
+Multi Launcher 起動引数コマンド一覧
+
+【ROMの指定】
+
+{ROM}
+選択したROMファイルのフルパスに置き換えます。
+
+【PICO-8】
+
+-run {ROM}
+
+【その他の例】
+
+{ROM}
+ROMのパスだけを渡します。
+
+--load {ROM}
+--load の後にROMパスを渡します。
+
+【拡張子の設定例】
+
+.p8;.p8.png
+.nes;.zip
+.sfc;.smc
+.gb;.gbc
+.gba
+.iso;.cue
+.bin;.rom
+
+【画像フォルダー】
+
+ROM名と同じ名前の画像を使用します。
+
+例：
+Mario.p8
+Mario.png
+
+対応画像：
+.png .jpg .jpeg .bmp .webp
+
+【注意】
+
+・{ROM} は大文字小文字を区別しません。
+・ROMのパスは引用符で囲まれます。
+・ROMを使わないゲームでは引数を自由に指定できます。
+・エミュレーターごとに必要な引数は異なります。

@@ -1,0 +1,57 @@
+[
+  {
+    "Name": "PICO8",
+    "ExePath": "D:\\pico-8\\pico8.exe",
+    "ImagePath": "",
+    "HasRom": true,
+    "RomFolder": "D:\\pico-8\\cart",
+    "RomImageFolder": "",
+    "RomExtensions": ".p8 / .p8.png",
+    "Arguments": "-run {ROM}",
+    "ThumbnailView": true
+  },
+  {
+    "Name": "ARDUBOY",
+    "ExePath": "D:\\APsoft\\ARDUBOY_EMU\\arduboy-emu.exe",
+    "ImagePath": "D:\\APsoft\\ARDUBOY_EMU\\icon.ico",
+    "HasRom": true,
+    "RomFolder": "D:\\APsoft\\ARDUBOY_EMU\\ROM",
+    "RomImageFolder": "D:\\APsoft\\ARDUBOY_EMU\\ROM\\thumbs",
+    "RomExtensions": ".hex",
+    "Arguments": "{ROM}",
+    "ThumbnailView": true
+  },
+  {
+    "Name": "nestopia",
+    "ExePath": "D:\\APsoft\\Nestopia\\nestopia.exe",
+    "ImagePath": "",
+    "HasRom": true,
+    "RomFolder": "D:\\APsoft\\Nestopia",
+    "RomImageFolder": "",
+    "RomExtensions": ".nes",
+    "Arguments": "{ROM}",
+    "ThumbnailView": true
+  },
+  {
+    "Name": "GBA",
+    "ExePath": "D:\\APsoft\\GBA\\visualboyadvance-m.exe",
+    "ImagePath": "",
+    "HasRom": true,
+    "RomFolder": "D:\\APsoft\\GBA",
+    "RomImageFolder": "",
+    "RomExtensions": ".gb / .gc / .gba",
+    "Arguments": "{ROM}",
+    "ThumbnailView": true
+  },
+  {
+    "Name": "Apple Warm",
+    "ExePath": "D:\\SteamLibrary\\steamapps\\common\\Apple Worm Logic Puzzle\\Launcher.exe",
+    "ImagePath": "",
+    "HasRom": false,
+    "RomFolder": "",
+    "RomImageFolder": "",
+    "RomExtensions": "",
+    "Arguments": "",
+    "ThumbnailView": true
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "DownloadPath": "F:\\",
+  "NotifyOnTransfer": false,
+  "NotifyOnComplete": false,
+  "Bitrate480p": "1200",
+  "Bitrate720p": "3000",
+  "Bitrate1080p": "6000",
+  "Bitrate2kPlus": ""
+}
